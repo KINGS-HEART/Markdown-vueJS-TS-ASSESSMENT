@@ -10,7 +10,7 @@ export default defineConfig({
       "@": path.resolve(__dirname, "./src"),
     },
   },
-  base: "/", // 👈 Needed for Netlify
+  base: "/", 
   build: {
     chunkSizeWarningLimit: 2000,
   },

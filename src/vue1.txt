@@ -1,0 +1,2 @@
+git mv src/pages/EditorPage.jsx src/pages/editorpage.jsx 
+git commit -m "Rename page files to match imports (fix case)"
